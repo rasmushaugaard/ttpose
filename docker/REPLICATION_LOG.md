@@ -167,7 +167,7 @@ L4 missed) stay as they are. Everything below the first item is extra and was no
    | Expert | **0.39** | **0.26** | 0.48 | 0.32 | 0.39 mm, 0.26 deg |
 
    So the values of the students are reproduced, and the values printed for the expert are equal to our 95 % region. The
-   bounds do not depend on this parameter. Two other random seeds changed the expert's region by less than 0.001 mm.
+   bounds do not depend on this parameter. Two other random seeds changed the expert's region by less than 0.003 mm.
 5. **Frame of the result.** The offset between the CAD origin of `matlab_logo_minkowski.ply` and the centre used by
    `run.py` is 20.6 mm.
 6. The words of the paper are "all within 0.87 mm and 0.74 deg of each other". With the four people the script gives
